@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contraseñas Seguras</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Generador de Contraseñas</h1>
+        
+        <div class="password-display">
+            <span id="password-text"></span>
+            <button id="copy-btn">Copiar</button>
+        </div>
+
+        <div class="options">
+            <div class="option-item">
+                <label for="length">Longitud:</label>
+                <input type="number" id="length" value="12" min="6" max="30">
+            </div>
+            
+            <div class="option-item">
+                <input type="checkbox" id="uppercase" checked>
+                <label for="uppercase">Incluir Mayúsculas</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="lowercase" checked>
+                <label for="lowercase">Incluir Minúsculas</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="numbers" checked>
+                <label for="numbers">Incluir Números</label>
+            </div>
+            
+            <div class="option-item">
+                <input type="checkbox" id="symbols" checked>
+                <label for="symbols">Incluir Símbolos</label>
+            </div>
+        </div>
+        
+        <button id="generate-btn">Generar Contraseña</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
